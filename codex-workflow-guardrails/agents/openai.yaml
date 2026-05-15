@@ -1,0 +1,4 @@
+interface:
+  display_name: "Codex Workflow Guardrails CN"
+  short_description: "Sharper Codex workflow for clean, controlled execution"
+  default_prompt: "Be brief, inspect before editing, change only what is needed, debug from root cause, and keep the worktree clean."
